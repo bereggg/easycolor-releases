@@ -2,6 +2,31 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
         <item>
+            <title>EasyColor 1.0.5</title>
+            <pubDate>Fri, 18 Dec 2026 00:18:03 +0000</pubDate>
+            <sparkle:version>1.0.5</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>What's new in 1.0.5</h3><ul><li>Organize into Stacks</li><li>Drop Stems Folder</li><li>Works with EasyName</li><li>Your Own Templates</li></ul>]]></description>
+            <enclosure url="https://github.com/bereggg/easycolor-releases/releases/download/v1.0.5/EasyColor-1.0.5.zip"
+                       type="application/octet-stream"
+                       sparkle:edSignature="hn8JvWQ5DJokL4x1+WKCAoXDremICiQyM+rQ7+aD6Yb/oF7uKm7vaPvPfq2MqvWyX3FiH2hv9Q8lABX4kQqfBQ==" length="80907914" />
+            <sparkle:deltas>
+                <enclosure url="https://github.com/bereggg/easycolor-releases/releases/download/v1.0.5/EasyColor-1.0.4-1.0.5.delta"
+                           sparkle:deltaFrom="1.0.4"
+                           type="application/octet-stream"
+                           sparkle:edSignature="rakhYZLM/lZ1phvvI5JfCsq0z5RWB9OirSziAjhz9tVJPmjqbc+yl3ae2Hb7mFhfqvXEngkdWl6qVz04Q74BBg==" length="2960606" />
+                <enclosure url="https://github.com/bereggg/easycolor-releases/releases/download/v1.0.5/EasyColor-1.0.3-1.0.5.delta"
+                           sparkle:deltaFrom="1.0.3"
+                           type="application/octet-stream"
+                           sparkle:edSignature="5pOukFcxTaoQdn38TzHNPQd1HNQMDvGxrPOJ7YPJZn1fqoCdnGu3zkyopXdEvFzX5Zwna9y1i4+zARiz6r2GBg==" length="3023442" />
+                <enclosure url="https://github.com/bereggg/easycolor-releases/releases/download/v1.0.5/EasyColor-1.0.2-1.0.5.delta"
+                           sparkle:deltaFrom="1.0.2"
+                           type="application/octet-stream"
+                           sparkle:edSignature="G/z62v4HZsAYAy0U22ewkco0DjuPHkqvEWsijhG7OtGUDMxTQqfw/N9FcR4BB/8xOJeXXqlajtVi/eZrq3dwAw==" length="3097598" />
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>EasyColor 1.0.4</title>
             <pubDate>Tue, 10 Nov 2026 17:07:50 +0000</pubDate>
             <sparkle:version>1.0.4</sparkle:version>
